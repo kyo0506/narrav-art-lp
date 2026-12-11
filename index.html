@@ -4,27 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>NARRAV | 手描きの原画と、企業の空間を、文化にする。</title>
-  <meta name="description" content="日本の漫画やアニメの制作現場から生まれた一点ものの原画を、来歴とUVカット額装とともに法人空間へ。飾って楽しみ、いつか手放すときまで伴走するプライベート・キュレーション。" />
-  <meta property="og:title" content="NARRAV | 手描きの原画と、企業の空間を、文化にする。" />
-  <meta property="og:description" content="一点ものの手描き原画を、来歴・UVカット額装とともに法人空間へご案内しています。" />
+  <title>原画を、経営者の手元へ。 | Narrav</title>
+  <meta name="description" content="手描きの漫画原画（一点もの）と、その作品の単行本第1巻を経営者へ。社長室に飾って楽しみ、AIが追う売りどきに次の買い手へつなぎます。" />
+  <meta property="og:title" content="原画を、経営者の手元へ。 | Narrav" />
+  <meta property="og:description" content="手描きの漫画原画と単行本第1巻。会社の経費として迎え、AIが追う売りどきまで伴走します。" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #ffffff;
-      --bg-tint: #f5f5f2;
-      --ink: #1a1a1a;
-      --ink-sub: #595959;
-      --ink-faint: #8c8c8c;
-      --brand: #1b365d;
-      --brand-hover: #132744;
-      --line: #e4e3de;
-      --line-dark: #c9c7c0;
-      --font-serif-jp: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-      --font-serif-en: 'EB Garamond', Georgia, serif;
+      --bg: #0e1013;
+      --bg-elev: #15181e;
+      --bg-card: #1a1e25;
+      --ink: #f2efe9;
+      --ink-sub: #a6aab3;
+      --ink-muted: #747985;
+      --line: rgba(242, 239, 233, 0.14);
+      --line-strong: rgba(242, 239, 233, 0.3);
+      --font-serif: 'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+      --font-num: 'Cormorant Garamond', Georgia, serif;
       --font-sans: 'Zen Kaku Gothic New', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', sans-serif;
     }
 
@@ -72,26 +71,6 @@
       padding: 0 36px;
     }
 
-    /* ---------- Shared Editorial Label (HERALBONY style) ---------- */
-    .sec-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-serif-en);
-      font-size: 18px;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      color: var(--ink);
-    }
-
-    .sec-tag::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      background: var(--brand);
-      flex-shrink: 0;
-    }
-
     /* ---------- Header ---------- */
     .header {
       position: fixed;
@@ -99,542 +78,499 @@
       left: 0;
       right: 0;
       z-index: 100;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(14, 16, 19, 0.9);
       backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(228, 227, 222, 0.65);
+      border-bottom: 1px solid var(--line);
     }
 
     .header-inner {
-      height: 76px;
+      height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 24px;
     }
 
-    .brand-logo {
-      font-family: var(--font-serif-en);
-      font-size: 21px;
-      font-weight: 400;
-      letter-spacing: 0.24em;
+    .brand {
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
       color: var(--ink);
     }
 
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-    }
-
-    .nav-links {
+    .nav {
       display: flex;
       align-items: center;
       gap: 28px;
-      font-family: var(--font-serif-en);
-      font-size: 15px;
-      letter-spacing: 0.06em;
+      font-size: 13px;
       color: var(--ink-sub);
     }
 
-    .nav-links a:hover {
+    .nav a:hover {
       color: var(--ink);
     }
 
     .btn-header {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 20px;
-      background: var(--brand);
-      color: #ffffff;
-      font-size: 11.5px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      border-radius: 3px;
-      transition: background 0.2s ease;
+      padding: 9px 18px;
+      border: 1px solid var(--line-strong);
+      color: var(--ink) !important;
+      font-size: 12.5px;
+      letter-spacing: 0.06em;
+      transition: background 0.2s ease, color 0.2s ease;
     }
 
     .btn-header:hover {
-      background: var(--brand-hover);
+      background: var(--ink);
+      color: var(--bg) !important;
     }
 
-    /* ---------- Hero (HERALBONY /collaboration/ inspired) ---------- */
+    /* ---------- Hero ---------- */
     .hero {
-      padding: 132px 0 84px;
-      background: var(--bg);
-    }
-
-    .hero-top-tag {
-      margin-bottom: 44px;
-    }
-
-    .hero-center {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 68px;
-    }
-
-    .hero-title {
-      font-family: var(--font-serif-jp);
-      font-size: clamp(28px, 3.8vw, 44px);
-      font-weight: 400;
-      line-height: 1.52;
-      letter-spacing: 0.06em;
-      color: var(--ink);
-      margin-bottom: 28px;
-    }
-
-    .hero-lead {
-      font-family: var(--font-serif-jp);
-      font-size: 15px;
-      color: var(--ink-sub);
-      line-height: 2.15;
-      letter-spacing: 0.03em;
-    }
-
-    /* Staggered 3-Photo Editorial Strip */
-    .photo-strip {
-      display: grid;
-      grid-template-columns: 0.92fr 1.26fr 0.88fr;
-      gap: 24px;
-      align-items: start;
-      margin-bottom: 48px;
-    }
-
-    .strip-item {
-      overflow: hidden;
-      background: var(--bg-tint);
-    }
-
-    .strip-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.7s ease;
-    }
-
-    .strip-item:hover img {
-      transform: scale(1.02);
-    }
-
-    .strip-1 {
-      aspect-ratio: 4 / 3;
-      margin-top: 32px;
-    }
-
-    .strip-2 {
-      aspect-ratio: 16 / 10;
-    }
-
-    .strip-3 {
-      aspect-ratio: 4 / 3;
-      margin-top: 52px;
-    }
-
-    .scroll-cue {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-      color: var(--ink-faint);
-      font-family: var(--font-serif-en);
-      font-size: 12px;
-      letter-spacing: 0.16em;
-    }
-
-    .scroll-line {
-      width: 1px;
-      height: 44px;
-      background: linear-gradient(180deg, var(--line-dark) 0%, transparent 100%);
-    }
-
-    /* ---------- Arched Approach Section (HERALBONY signature soft curve) ---------- */
-    .approach-wrap {
-      position: relative;
-      background: var(--bg-tint);
-      margin-top: 24px;
-      padding: 112px 0 116px;
-      scroll-margin-top: 72px;
-    }
-
-    .approach-wrap::before {
-      content: "";
-      position: absolute;
-      top: -48px;
-      left: -5%;
-      width: 110%;
-      height: 96px;
-      background: var(--bg-tint);
-      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-      pointer-events: none;
-    }
-
-    .approach-inner {
-      position: relative;
-      z-index: 1;
-    }
-
-    .section-intro {
-      text-align: center;
-      max-width: 680px;
-      margin: 28px auto 68px;
-    }
-
-    .section-heading {
-      font-family: var(--font-serif-jp);
-      font-size: clamp(24px, 2.9vw, 34px);
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: 0.05em;
-      margin-bottom: 18px;
-    }
-
-    .section-sub {
-      font-size: 14.5px;
-      color: var(--ink-sub);
-      line-height: 2;
-    }
-
-    .approach-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 44px 56px;
-    }
-
-    .approach-item {
-      padding-top: 22px;
-      border-top: 1px solid var(--line-dark);
-    }
-
-    .approach-num {
-      font-size: 11.5px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      color: var(--brand);
-      margin-bottom: 12px;
-    }
-
-    .approach-item h3 {
-      font-family: var(--font-serif-jp);
-      font-size: 19px;
-      font-weight: 500;
-      line-height: 1.55;
-      letter-spacing: 0.03em;
-      margin-bottom: 12px;
-    }
-
-    .approach-item p {
-      font-size: 14px;
-      color: var(--ink-sub);
-      line-height: 1.95;
-    }
-
-    /* ---------- Spaces / Exhibition Catalog Style ---------- */
-    .spaces-section {
-      padding: 120px 0 112px;
-      background: var(--bg);
-      scroll-margin-top: 72px;
-    }
-
-    .spaces-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 32px;
-      margin-bottom: 56px;
-      flex-wrap: wrap;
-    }
-
-    .spaces-header h2 {
-      font-family: var(--font-serif-jp);
-      font-size: clamp(24px, 2.8vw, 32px);
-      font-weight: 400;
-      letter-spacing: 0.05em;
-      margin-top: 18px;
-      line-height: 1.5;
-    }
-
-    .spaces-header p {
-      max-width: 420px;
-      font-size: 13.5px;
-      color: var(--ink-sub);
-      line-height: 1.95;
-    }
-
-    /* Featured full-width catalog block */
-    .case-featured {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 44px;
-      align-items: center;
-      margin-bottom: 76px;
-    }
-
-    .case-photo {
-      overflow: hidden;
-      background: var(--bg-tint);
-      aspect-ratio: 16 / 10;
-    }
-
-    .case-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* HERALBONY signature metadata hairline */
-    .meta-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding-bottom: 12px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--line);
-      font-size: 11.5px;
-      letter-spacing: 0.1em;
-    }
-
-    .meta-left {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--ink);
-      font-weight: 500;
-    }
-
-    .meta-left::before {
-      content: "";
-      width: 5px;
-      height: 5px;
-      background: var(--brand);
-    }
-
-    .meta-right {
-      color: var(--ink-sub);
-      letter-spacing: 0.04em;
-    }
-
-    .case-title {
-      font-family: var(--font-serif-jp);
-      font-size: 22px;
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: 0.03em;
-      margin-bottom: 14px;
-    }
-
-    .case-body {
-      font-size: 14px;
-      color: var(--ink-sub);
-      line-height: 1.95;
-      margin-bottom: 18px;
-    }
-
-    .case-price {
-      font-size: 13px;
-      color: var(--ink);
-      font-weight: 500;
-      letter-spacing: 0.03em;
-    }
-
-    /* Asymmetric Staggered 2-Column Cases */
-    .case-pair {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 52px;
-      align-items: start;
-    }
-
-    .case-card-right {
-      margin-top: 64px;
-    }
-
-    .case-card .case-photo {
-      margin-bottom: 22px;
-    }
-
-    .case-card .case-title {
-      font-size: 19.5px;
-    }
-
-    .tax-footnote {
-      margin-top: 64px;
-      padding-top: 22px;
-      border-top: 1px solid var(--line);
-      font-size: 12.5px;
-      color: var(--ink-faint);
-      line-height: 1.9;
-    }
-
-    /* ---------- Trust & Provenance Section ---------- */
-    .trust-section {
-      padding: 108px 0;
-      background: var(--bg-tint);
-      border-top: 1px solid var(--line);
-      scroll-margin-top: 72px;
-    }
-
-    .trust-grid {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .trust-photo {
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-      background: #ecebe6;
-    }
-
-    .trust-photo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .trust-caption {
-      margin-top: 12px;
-      font-size: 12px;
-      color: var(--ink-faint);
-    }
-
-    .trust-heading {
-      font-family: var(--font-serif-jp);
-      font-size: clamp(22px, 2.5vw, 29px);
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: 0.04em;
-      margin: 18px 0 30px;
-    }
-
-    .trust-list {
-      border-top: 1px solid var(--line-dark);
-    }
-
-    .trust-row {
-      padding: 20px 0;
+      padding: 132px 0 96px;
       border-bottom: 1px solid var(--line);
     }
 
-    .trust-row dt {
-      font-family: var(--font-serif-jp);
-      font-size: 15.5px;
-      font-weight: 500;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-
-    .trust-row dd {
-      font-size: 13.5px;
-      color: var(--ink-sub);
-      line-height: 1.9;
-    }
-
-    /* ---------- Dual CTA (HERALBONY CONTACT US / DOWNLOAD pattern) ---------- */
-    .cta-section {
-      padding: 112px 0 120px;
-      background: var(--bg);
-      scroll-margin-top: 72px;
-    }
-
-    .dual-cta {
+    .hero-top {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 32px;
-    }
-
-    .dual-col {
-      padding: 56px 40px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .dual-col:first-child {
-      border-right: 1px solid var(--line);
-    }
-
-    .dual-en {
-      font-family: var(--font-serif-en);
-      font-size: 26px;
-      font-weight: 400;
-      letter-spacing: 0.14em;
-      color: var(--ink);
-      margin-bottom: 10px;
-    }
-
-    .dual-jp {
-      font-family: var(--font-serif-jp);
-      font-size: 14.5px;
-      color: var(--ink-sub);
-      margin-bottom: 28px;
-      line-height: 1.85;
-      max-width: 340px;
-    }
-
-    .btn-quiet {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-width: 240px;
-      padding: 15px 28px;
-      background: #ffffff;
-      border: 1px solid var(--line-dark);
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.14em;
-      transition: all 0.2s ease;
-    }
-
-    .btn-quiet:hover,
-    .btn-quiet.active {
-      border-color: var(--brand);
-      background: var(--brand);
-      color: #ffffff;
-    }
-
-    .no-push-note {
-      text-align: center;
-      font-size: 13px;
-      color: var(--ink-faint);
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: end;
       margin-bottom: 52px;
     }
 
-    /* Clean Inline Form Panel */
-    .form-panel {
-      max-width: 620px;
-      margin: 0 auto;
-      padding: 44px 44px 48px;
-      background: var(--bg-tint);
-      border-top: 2px solid var(--brand);
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 4.8vw, 56px);
+      font-weight: 400;
+      line-height: 1.36;
+      letter-spacing: 0.04em;
     }
 
-    .form-mode-head {
+    .hero-right {
+      padding-bottom: 6px;
+    }
+
+    .hero-lead {
+      font-size: 15px;
+      color: var(--ink-sub);
+      line-height: 2.05;
+      margin-bottom: 28px;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 32px;
+      background: var(--ink);
+      color: var(--bg);
+      border: 1px solid var(--ink);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-white:hover {
+      opacity: 0.85;
+    }
+
+    .hero-visual {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .visual-caption {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 28px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--line-dark);
+      align-items: center;
+      gap: 16px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      flex-wrap: wrap;
     }
 
-    .form-mode-title {
-      font-family: var(--font-serif-jp);
+    /* ---------- Shared Section Styling ---------- */
+    .section {
+      padding: 104px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 72px;
+    }
+
+    .section-elev {
+      background: var(--bg-elev);
+    }
+
+    .sec-kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 38px);
+      font-weight: 400;
+      line-height: 1.45;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+
+    .sec-lead {
+      font-size: 15px;
+      color: var(--ink-sub);
+      max-width: 620px;
+      line-height: 2;
+    }
+
+    /* ---------- Section 1: 入口（原画＋第1巻＆経費） ---------- */
+    .entry-photos {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 24px;
+      margin: 48px 0 56px;
+      align-items: start;
+    }
+
+    .entry-photo-box {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--bg-card);
+    }
+
+    .entry-photo-box img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .entry-photo-sub {
+      margin-top: 36px;
+    }
+
+    .entry-photo-cap {
+      padding: 12px 16px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--line);
+    }
+
+    .two-col-rule {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      margin-bottom: 48px;
+    }
+
+    .rule-head {
+      font-family: var(--font-serif);
       font-size: 19px;
+      font-weight: 500;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line-strong);
+      margin-bottom: 20px;
+    }
+
+    .bullet-list {
+      list-style: none;
+    }
+
+    .bullet-list li {
+      padding: 10px 0 10px 18px;
+      position: relative;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .bullet-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--ink-muted);
+    }
+
+    .rule-note {
+      margin-top: 14px;
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      line-height: 1.9;
+    }
+
+    /* Tax Benefit Box (v8 P3 core) */
+    .tax-panel {
+      padding: 36px 40px;
+      background: var(--bg-card);
+      border: 1px solid var(--line-strong);
+    }
+
+    .tax-panel-label {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: var(--ink-sub);
+      margin-bottom: 14px;
+    }
+
+    .tax-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      margin-bottom: 22px;
+    }
+
+    .tax-item-num {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--ink);
+    }
+
+    .tax-item p {
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 1.9;
+    }
+
+    .tax-item strong {
+      color: var(--ink);
       font-weight: 500;
     }
 
-    .form-mode-sub {
+    .tax-footnote {
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
       font-size: 12px;
-      color: var(--ink-faint);
+      color: var(--ink-muted);
+      line-height: 1.85;
+    }
+
+    /* ---------- Section 2: 海外オークション落札実績（v8 P5） ---------- */
+    .market-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 64px;
+      margin-top: 48px;
+      align-items: start;
+    }
+
+    .sub-heading {
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      color: var(--ink-sub);
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line-strong);
+      margin-bottom: 8px;
+    }
+
+    .auction-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .auction-table th {
+      text-align: left;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .auction-table th.num,
+    .auction-table td.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .auction-table td {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    .auction-table td.usd {
+      color: var(--ink-sub);
+      font-family: var(--font-num);
+      font-size: 18px;
+      letter-spacing: 0.03em;
+    }
+
+    .auction-table td.jpy {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .lot-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .lot-item {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .lot-price {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 3.6vw, 44px);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .lot-name {
+      font-size: 14.5px;
+      color: var(--ink-sub);
+    }
+
+    .market-footnote {
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.85;
+    }
+
+    /* ---------- Section 3: 出口（AI売りどき通知・v8 P4） ---------- */
+    .exit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      margin-top: 48px;
+      margin-bottom: 40px;
+    }
+
+    .signal-item {
+      display: flex;
+      align-items: baseline;
+      gap: 18px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .signal-num {
+      font-family: var(--font-num);
+      font-size: 18px;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .signal-text {
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .exit-copy {
+      font-size: 15.5px;
+      color: var(--ink-sub);
+      line-height: 2.05;
+    }
+
+    .honest-bar {
+      padding: 22px 26px;
+      border-left: 2px solid var(--ink-sub);
+      background: rgba(255, 255, 255, 0.03);
+      font-family: var(--font-serif);
+      font-size: 15px;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+    }
+
+    /* ---------- Section 4: 取引の流れ（v8 P6・P7） ---------- */
+    .flow-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin: 48px 0 36px;
+    }
+
+    .flow-col {
+      padding-top: 20px;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .flow-step {
+      font-family: var(--font-num);
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .flow-col h3 {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .flow-col p {
+      font-size: 13.5px;
+      color: var(--ink-sub);
+      line-height: 1.85;
+    }
+
+    .direct-note {
+      font-size: 14px;
+      color: var(--ink-sub);
+      line-height: 2;
+      max-width: 780px;
+    }
+
+    .rights-note {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.85;
+    }
+
+    /* ---------- Section 5: テスト案内フォーム（v8 P9） ---------- */
+    .form-split {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .poc-spec {
+      margin-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .poc-spec-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 13.5px;
+    }
+
+    .poc-spec-row span:first-child {
+      color: var(--ink-muted);
+    }
+
+    .poc-spec-row span:last-child {
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .form-box {
+      padding: 40px 38px;
+      background: var(--bg-card);
+      border: 1px solid var(--line);
     }
 
     .field {
@@ -653,23 +589,27 @@
       margin-left: 8px;
       font-size: 11.5px;
       font-weight: 400;
-      color: var(--ink-faint);
+      color: var(--ink-muted);
     }
 
-    .field-input {
+    .input {
       width: 100%;
       padding: 13px 14px;
-      background: #ffffff;
-      border: 1px solid var(--line-dark);
+      background: var(--bg);
+      border: 1px solid var(--line-strong);
+      color: var(--ink);
       font-family: inherit;
       font-size: 14.5px;
-      color: var(--ink);
       outline: none;
       transition: border-color 0.15s ease;
     }
 
-    .field-input:focus {
-      border-color: var(--brand);
+    .input::placeholder {
+      color: #5c606b;
+    }
+
+    .input:focus {
+      border-color: var(--ink);
     }
 
     .budget-grid {
@@ -678,29 +618,30 @@
       gap: 10px;
     }
 
-    .budget-item {
+    .budget-opt {
       display: flex;
       align-items: center;
       gap: 8px;
       padding: 12px 14px;
-      background: #ffffff;
-      border: 1px solid var(--line-dark);
+      background: var(--bg);
+      border: 1px solid var(--line);
       font-size: 13px;
+      color: var(--ink-sub);
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: border-color 0.15s ease, color 0.15s ease;
     }
 
-    .budget-item input {
-      accent-color: var(--brand);
+    .budget-opt input {
+      accent-color: var(--ink);
     }
 
-    .budget-item:has(input:checked) {
-      border-color: var(--brand);
-      background: #eef2f7;
-      font-weight: 500;
+    .budget-opt:has(input:checked) {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: rgba(242, 239, 233, 0.06);
     }
 
-    .consent-label {
+    .consent-row {
       display: flex;
       align-items: flex-start;
       gap: 10px;
@@ -711,9 +652,9 @@
       cursor: pointer;
     }
 
-    .consent-label input {
+    .consent-row input {
       margin-top: 4px;
-      accent-color: var(--brand);
+      accent-color: var(--ink);
       flex-shrink: 0;
     }
 
@@ -721,7 +662,7 @@
       background: none;
       border: none;
       padding: 0;
-      color: var(--brand);
+      color: var(--ink);
       text-decoration: underline;
       text-underline-offset: 3px;
       font-size: inherit;
@@ -731,70 +672,69 @@
       display: none;
       margin-bottom: 14px;
       font-size: 12.5px;
-      color: #a33226;
+      color: #e2786d;
     }
 
     .err-msg.show {
       display: block;
     }
 
-    .btn-send {
+    .btn-submit {
       width: 100%;
       padding: 16px 24px;
-      background: var(--brand);
-      color: #ffffff;
-      border: 1px solid var(--brand);
-      font-size: 14px;
+      background: var(--ink);
+      color: var(--bg);
+      border: 1px solid var(--ink);
+      font-size: 14.5px;
       font-weight: 500;
       letter-spacing: 0.08em;
-      transition: background 0.2s ease;
+      transition: opacity 0.2s ease;
     }
 
-    .btn-send:hover {
-      background: var(--brand-hover);
+    .btn-submit:hover {
+      opacity: 0.86;
     }
 
-    .done-state {
+    .done-box {
       display: none;
-      text-align: left;
     }
 
-    .done-state.show {
+    .done-box.show {
       display: block;
     }
 
-    .done-state h3 {
-      font-family: var(--font-serif-jp);
-      font-size: 20px;
+    .done-box h3 {
+      font-family: var(--font-serif);
+      font-size: 22px;
       font-weight: 400;
       margin-bottom: 12px;
     }
 
-    .done-state p {
+    .done-box p {
       font-size: 14px;
       color: var(--ink-sub);
-      line-height: 1.9;
+      line-height: 1.95;
     }
 
     .debug-bar {
-      margin-top: 22px;
-      padding-top: 14px;
-      border-top: 1px solid var(--line-dark);
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
       font-size: 12px;
-      color: var(--ink-faint);
+      color: var(--ink-muted);
     }
 
     .debug-json {
       display: none;
       margin-top: 12px;
       padding: 14px;
-      background: #ffffff;
+      background: var(--bg);
       border: 1px solid var(--line);
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11.5px;
       line-height: 1.6;
+      color: var(--ink-sub);
       overflow-x: auto;
-      color: var(--ink);
     }
 
     .debug-json.show {
@@ -803,11 +743,9 @@
 
     /* ---------- Footer ---------- */
     .footer {
-      padding: 48px 0 60px;
-      border-top: 1px solid var(--line);
-      background: var(--bg);
+      padding: 44px 0 56px;
       font-size: 12px;
-      color: var(--ink-faint);
+      color: var(--ink-muted);
       line-height: 1.9;
     }
 
@@ -815,16 +753,8 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 28px;
+      gap: 24px;
       flex-wrap: wrap;
-    }
-
-    .footer-brand {
-      font-family: var(--font-serif-en);
-      font-size: 17px;
-      letter-spacing: 0.22em;
-      color: var(--ink);
-      margin-bottom: 6px;
     }
 
     /* ---------- Modal ---------- */
@@ -832,7 +762,7 @@
       position: fixed;
       inset: 0;
       z-index: 200;
-      background: rgba(20, 24, 31, 0.48);
+      background: rgba(0, 0, 0, 0.72);
       display: none;
       align-items: center;
       justify-content: center;
@@ -844,13 +774,14 @@
     }
 
     .modal-card {
-      background: #ffffff;
+      background: var(--bg-elev);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
       width: 100%;
       max-width: 620px;
       max-height: 82vh;
       overflow-y: auto;
       padding: 36px 34px;
-      border-top: 3px solid var(--brand);
       position: relative;
     }
 
@@ -865,9 +796,9 @@
     }
 
     .modal-card h3 {
-      font-family: var(--font-serif-jp);
+      font-family: var(--font-serif);
       font-size: 19px;
-      font-weight: 500;
+      font-weight: 400;
       margin-bottom: 18px;
     }
 
@@ -882,30 +813,30 @@
       margin-bottom: 10px;
     }
 
+    .modal-card strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
     /* ---------- Responsive ---------- */
     @media (max-width: 900px) {
       .container { padding: 0 22px; }
-      .nav-links { display: none; }
+      .nav a:not(.btn-header) { display: none; }
       .hero { padding: 108px 0 64px; }
-      .photo-strip {
+      .section { padding: 72px 0; }
+      .hero-top,
+      .entry-photos,
+      .two-col-rule,
+      .tax-grid,
+      .market-grid,
+      .exit-grid,
+      .flow-row,
+      .form-split {
         grid-template-columns: 1fr;
-        gap: 16px;
+        gap: 32px;
       }
-      .strip-1, .strip-3 { margin-top: 0; }
-      .approach-grid,
-      .case-featured,
-      .case-pair,
-      .trust-grid,
-      .dual-cta {
-        grid-template-columns: 1fr;
-      }
-      .case-card-right { margin-top: 0; }
-      .dual-col:first-child {
-        border-right: none;
-        border-bottom: 1px solid var(--line);
-      }
-      .dual-col { padding: 40px 20px; }
-      .form-panel { padding: 32px 22px; }
+      .entry-photo-sub { margin-top: 0; }
+      .tax-panel, .form-box { padding: 28px 22px; }
       .budget-grid { grid-template-columns: 1fr; }
     }
   </style>
@@ -915,300 +846,355 @@
   <!-- Header -->
   <header class="header">
     <div class="container header-inner">
-      <a href="#" class="brand-logo">NARRAV</a>
-      <div class="header-right">
-        <nav class="nav-links">
-          <a href="#approach">Approach</a>
-          <a href="#spaces">Spaces</a>
-          <a href="#trust">Trust</a>
-        </nav>
-        <a href="#action" class="btn-header" onclick="switchMode('catalog')">CATALOG</a>
-      </div>
+      <a href="#" class="brand">NARRAV</a>
+      <nav class="nav">
+        <a href="#entry">入口と経費</a>
+        <a href="#market">落札実績</a>
+        <a href="#exit">売りどきと出口</a>
+        <a href="#flow">取引の流れ</a>
+        <a href="#request" class="btn-header">作品リストを見る</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero: White space + Editorial Statement + Staggered Photo Strip (No pushy CTA) -->
+    <!-- Hero (v8 P1 core copy + Manga Manuscript & Vol.1 photo) -->
     <section class="hero">
       <div class="container">
-        <div class="hero-top-tag">
-          <span class="sec-tag">Corporate Art</span>
-        </div>
-
-        <div class="hero-center">
+        <div class="hero-top">
           <h1 class="hero-title">
-            手描きの原画と、<br />
-            企業の空間を、文化にする。
+            原画を、<br />
+            経営者の手元へ。
           </h1>
-          <p class="hero-lead">
-            日本の漫画やアニメの制作現場から生まれた、世界に一点だけの原画。<br />
-            社長室や応接室を彩る美術品として迎え、来歴とともに次の時代へつなぐ、<br />
-            法人向けのプライベート・キュレーションです。
-          </p>
-        </div>
-
-        <div class="photo-strip">
-          <div class="strip-item strip-1">
-            <img src="images/hero-room.jpg" alt="静かな社長室の白い壁に掛かる額装された手描き原画" />
-          </div>
-          <div class="strip-item strip-2">
-            <img src="images/gallery-wall.jpg" alt="応接室の白い壁に3枚並んで展示された手描き原画ギャラリーウォール" />
-          </div>
-          <div class="strip-item strip-3">
-            <img src="images/gallery-detail.jpg" alt="ギャラリーの無垢材テーブル上の額装原画と白い手袋" />
+          <div class="hero-right">
+            <p class="hero-lead">
+              手描きの漫画原画（一点もの）と、その作品の単行本第1巻をセットで。<br />
+              社長室や応接室に飾って楽しみ、AIが追う“売りどき”が来たら次の買い手へおつなぎします。
+            </p>
+            <a href="#request" class="btn-white">ご案内できる作品リストを見る</a>
           </div>
         </div>
 
-        <div class="scroll-cue" aria-hidden="true">
-          <span>scroll</span>
-          <span class="scroll-line"></span>
+        <figure class="hero-visual">
+          <img src="images/manga-hero.jpg" alt="手描きの漫画原画の額装と、添えられた単行本第1巻の展示イメージ" />
+        </figure>
+        <div class="visual-caption">
+          <span>一点ものの手描き原画 ＋ 作品のはじまりとしての単行本第1巻（イメージ）</span>
+          <span>※ 権利保護のため、実作品の写真は個別のご案内にて開示しています</span>
         </div>
       </div>
     </section>
 
-    <!-- Section 1: Approach (HERALBONY curved subtle tint section) -->
-    <section id="approach" class="approach-wrap">
-      <div class="container approach-inner">
-        <span class="sec-tag">Approach</span>
-
-        <div class="section-intro">
-          <h2 class="section-heading">
-            飾って楽しみ、会社の財務にも向き合う。
-          </h2>
-          <p class="section-sub">
-            原画を単なるコレクションや節税商材ではなく、「企業の美意識を宿す一点ものの美術品」として迎えるための4つの視点。
-          </p>
-        </div>
-
-        <div class="approach-grid">
-          <article class="approach-item">
-            <div class="approach-num">01</div>
-            <h3>一点ものの原画を、空間の象徴に</h3>
-            <p>複製版画やポスターではない、作家の手の跡がそのまま残る一点もの。来客・採用・海外パートナーとの商談で、企業の個性や文化への敬意を静かに伝えます。</p>
-          </article>
-
-          <article class="approach-item">
-            <div class="approach-num">02</div>
-            <h3>来歴証明とUVカット額装で、価値を守る</h3>
-            <p>古物商許可を持つ提携ギャラリーによる来歴確認・認証と、紫外線による退色を抑える美術館仕様の額装により、オフィス展示と長期保存を両立します。</p>
-          </article>
-
-          <article class="approach-item">
-            <div class="approach-num">03</div>
-            <h3>会社の経費枠と整合する価格帯設計</h3>
-            <p>2026年4月改正の少額特例（1点40万円未満・年300万円まで一括損金）や、2027年1月予定の通達改正案（200万円未満の減価償却）を踏まえ、額装込みの総額で明快にご提案します。</p>
-          </article>
-
-          <article class="approach-item">
-            <div class="approach-num">04</div>
-            <h3>市場動向の観測と、手放すときの伴走</h3>
-            <p>国内外オークションの落札価格や作品の話題を追い続け、将来売却を検討される際には、提携ギャラリーや国内外のオークション会社への出品先をご案内します。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 2: Spaces (HERALBONY Catalog Metadata + Asymmetric Layout) -->
-    <section id="spaces" class="spaces-section">
+    <!-- Section 1: 入口（社長室に飾れて経費で買えるメリット — v8 P3） -->
+    <section id="entry" class="section section-elev">
       <div class="container">
-        <div class="spaces-header">
-          <div>
-            <span class="sec-tag">Spaces</span>
-            <h2>空間とご予算に合わせた、<br />3つの迎え方。</h2>
+        <div class="sec-kicker">入口</div>
+        <h2 class="sec-title">原画と単行本第1巻を、経営者につなぐ。</h2>
+        <p class="sec-lead">
+          原画は世界に一点だけの肉筆。第1巻は、その作品がはじまった一冊として添えます。社長室や応接室の空間を彩りながら、法人として迎えられる仕組みです。
+        </p>
+
+        <div class="entry-photos">
+          <div class="entry-photo-box">
+            <img src="images/manga-room.jpg" alt="社長室・応接室の壁に額装された漫画原画とサイドボードの単行本" />
+            <div class="entry-photo-cap">社長室・応接室への展示イメージ（紫外線による退色を抑えるUVカット額装）</div>
           </div>
-          <p>
-            まずは社長室へ1点から迎える導入も、応接室を複数作品で統一感ある空間に仕上げる構成も。会社の決算タイミングや空間に合わせてご提案します。
+          <div class="entry-photo-box entry-photo-sub">
+            <img src="images/manga-set.jpg" alt="手描きの漫画生原稿とヴィンテージ単行本、白い美術館用コットン手袋" />
+            <div class="entry-photo-cap">手描き原画 ＋ 単行本第1巻（来歴確認のうえお届け）</div>
+          </div>
+        </div>
+
+        <div class="two-col-rule">
+          <div>
+            <h3 class="rule-head">おつなぎするもの</h3>
+            <ul class="bullet-list">
+              <li>手描きの原画（一点もの・UVカット額装・来歴つき）</li>
+              <li>その作品の単行本第1巻</li>
+            </ul>
+            <p class="rule-note">原画は一点もの。第1巻は、作品がはじまった一冊として添えます（※原画単体でのご案内も可能です）。</p>
+          </div>
+          <div>
+            <h3 class="rule-head">なぜ経営者か</h3>
+            <ul class="bullet-list">
+              <li>社長室や応接室に飾れる</li>
+              <li>好きな作品を持つことに価値を感じる</li>
+              <li>自分で決めて、すぐに買える</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tax-panel">
+          <div class="tax-panel-label">経営者のメリット：会社の経費にしていける</div>
+          <div class="tax-grid">
+            <div class="tax-item">
+              <div class="tax-item-num">40万円未満は、買った年に一括経費</div>
+              <p>
+                中小企業（青色申告・従業員400人以下等）なら、<strong>1点40万円未満</strong>は買った年に一括で経費にできる特例があります（年間合計300万円まで／2026年4月改正）。例として39万円を複数点迎える導入にも対応できます。
+              </p>
+            </div>
+            <div class="tax-item">
+              <div class="tax-item-num">100万円未満は、減価償却で経費化</div>
+              <p>
+                1点100万円未満の美術品は、会社で買えば<strong>減価償却（原則8年）</strong>で経費にしていけます。国税庁の通達改正案により、<strong>2027年1月からは200万円未満へ拡大予定</strong>です。
+              </p>
+            </div>
+          </div>
+          <p class="tax-footnote">
+            ※ 額装代・送料も取得価額に含まれます。経費化した作品を将来売却した場合は売却額が益金（課税対象）となります。歴史的・希少価値が高く代替性がないと判定された場合や償却資産税の扱いを含め、漫画原稿・単行本での実際の処理は必ず顧問税理士にご確認ください。
           </p>
         </div>
+      </div>
+    </section>
 
-        <!-- Case 01: Featured -->
-        <article class="case-featured">
-          <div class="case-photo">
-            <img src="images/hero-room.jpg" alt="社長室に1点の原画を展示した事例イメージ" />
-          </div>
+    <!-- Section 2: 海外オークション落札実績（v8 P5） -->
+    <section id="market" class="section">
+      <div class="container">
+        <div class="sec-kicker">市場の現実</div>
+        <h2 class="sec-title">第1巻や原画には、すでに値段がついています。</h2>
+        <p class="sec-lead">
+          日本の漫画原画や初版単行本は、海外のコレクターズ・オークションでも独立した市場として活発に取引されています。
+        </p>
+
+        <div class="market-grid">
           <div>
-            <div class="meta-bar">
-              <span class="meta-left">SPACE 01</span>
-              <span class="meta-right">社長室・執務室</span>
-            </div>
-            <h3 class="case-title">最初の一点を、社長室の壁に。</h3>
-            <p class="case-body">
-              額装・諸費用込みで1点40万円未満に収まるレンジ。青色申告の中小企業（従業員400人以下等）であれば、購入した期に一括で経費化できる特例の対象になり得ます。決算月の設置でも月割になりません。
-            </p>
-            <div class="case-price">目安：1点 30〜39万円（税抜・額装込）</div>
+            <div class="sub-heading">11月に落札された単行本（日本語版）</div>
+            <table class="auction-table">
+              <thead>
+                <tr>
+                  <th>作品</th>
+                  <th class="num">落札額</th>
+                  <th class="num">円換算</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>鬼滅の刃 1巻初版</td>
+                  <td class="num usd">$1,275</td>
+                  <td class="num jpy">約20.3万円</td>
+                </tr>
+                <tr>
+                  <td>BLEACH 1巻初版</td>
+                  <td class="num usd">$400</td>
+                  <td class="num jpy">約6.4万円</td>
+                </tr>
+                <tr>
+                  <td>呪術廻戦 1巻初版</td>
+                  <td class="num usd">$260</td>
+                  <td class="num jpy">約4.1万円</td>
+                </tr>
+                <tr>
+                  <td>ドラゴンボール 42巻初版</td>
+                  <td class="num usd">&euro;229</td>
+                  <td class="num jpy">約4.0万円</td>
+                </tr>
+                <tr>
+                  <td>ONE PIECE 1巻初版</td>
+                  <td class="num usd">$227.50</td>
+                  <td class="num jpy">約3.6万円</td>
+                </tr>
+                <tr>
+                  <td>黄泉のツガイ 1巻初版</td>
+                  <td class="num usd">$134.50</td>
+                  <td class="num jpy">約2.1万円</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-        </article>
 
-        <!-- Case 02 & 03: Asymmetric staggered pair -->
-        <div class="case-pair">
-          <article class="case-card">
-            <div class="case-photo">
-              <img src="images/gallery-wall.jpg" alt="応接室の白い壁に3点の原画を並べたギャラリーウォール" />
+          <div>
+            <div class="sub-heading">高く売れた例</div>
+            <div class="lot-list">
+              <div class="lot-item">
+                <div class="lot-price">約199万円</div>
+                <div class="lot-name">ONE PIECE 1巻初版（鑑定9.2）</div>
+              </div>
+              <div class="lot-item">
+                <div class="lot-price">約716万円</div>
+                <div class="lot-name">ドラゴンボール 連載開始号</div>
+              </div>
+              <div class="lot-item">
+                <div class="lot-price">約84万円</div>
+                <div class="lot-name">アトム大使 部分原稿</div>
+              </div>
             </div>
-            <div class="meta-bar">
-              <span class="meta-left">SPACE 02</span>
-              <span class="meta-right">応接室・会議室</span>
-            </div>
-            <h3 class="case-title">複数点でつくる、応接室のギャラリーウォール。</h3>
-            <p class="case-body">
-              年代やトーンを揃えた3〜7点の原画で空間全体をキュレーション。1点40万円未満の枠を組み合わせることで、年間上限300万円の特例をオフィスづくりに活かせます。
-            </p>
-            <div class="case-price">目安：117〜273万円（39万円 × 3〜7点・税抜）</div>
-          </article>
-
-          <article class="case-card case-card-right">
-            <div class="case-photo">
-              <img src="images/certificate.jpg" alt="美術館仕様の黒額縁と和紙の来歴証明書" />
-            </div>
-            <div class="meta-bar">
-              <span class="meta-left">SPACE 03</span>
-              <span class="meta-right">エントランス・象徴的一点</span>
-            </div>
-            <h3 class="case-title">来歴とともに迎える、象徴的な一点。</h3>
-            <p class="case-body">
-              海外オークションでも評価される上位クラスの一点もの。国税庁の通達改正案により、2027年1月からは200万円未満が減価償却（8年定率法・月割）の対象へ広がる見込みです。
-            </p>
-            <div class="case-price">目安：100〜195万円（税抜・額装込）／ 200万円〜の特注探索も可</div>
-          </article>
+          </div>
         </div>
 
-        <p class="tax-footnote">
-          ※ 経費化した作品を将来売却する場合、売却手取額は会社の益金として課税されます（業績の波や役員退職金の支給期と合わせることで資金繰り・税負担の平準化に活かせます）。歴史的・希少価値が高く代替性がないと税務当局が判断した場合は金額に関わらず償却できないリスクや、地方税（償却資産税）の対象となる点を含め、実際の会計処理は必ず貴社の顧問税理士にご確認ください。
+        <p class="market-footnote">
+          海外オークションの落札結果。1ドル＝159.22円、1ユーロ＝174.11円（日銀 11月25日）で換算。<br />
+          ※ 上記は過去の一部海外オークション事例であり、作品・保存状態・鑑定グレード・為替により価格は大きく変動します。将来の値上がりや同水準での売却を保証するものではありません。
         </p>
       </div>
     </section>
 
-    <!-- Section 3: Trust & Transparency (Japanime + Art to Heritage) -->
-    <section id="trust" class="trust-section">
-      <div class="container trust-grid">
-        <div>
-          <div class="trust-photo">
-            <img src="images/gallery-detail.jpg" alt="来歴確認された額装原画と美術館用コットン手袋" />
+    <!-- Section 3: 出口（AI売りどき通知・v8 P4） -->
+    <section id="exit" class="section section-elev">
+      <div class="container">
+        <div class="sec-kicker">出口</div>
+        <h2 class="sec-title">買った方が、高く売れるときまで付き合う。</h2>
+
+        <div class="exit-grid">
+          <div>
+            <h3 class="rule-head">Narravが見ているもの</h3>
+            <div class="signal-item">
+              <span class="signal-num">01</span>
+              <span class="signal-text">オークションでの落札価格</span>
+            </div>
+            <div class="signal-item">
+              <span class="signal-num">02</span>
+              <span class="signal-text">アニメ化や続編などの話題</span>
+            </div>
+            <div class="signal-item">
+              <span class="signal-num">03</span>
+              <span class="signal-text">SNSでの反響</span>
+            </div>
           </div>
-          <p class="trust-caption">一点ものの現物を、古物商許可を有する提携ギャラリーより直接お届けします。</p>
+
+          <div>
+            <h3 class="rule-head">売りどきが来たら</h3>
+            <p class="exit-copy">
+              AIでこれらのデータを追い続け、値段が上がりそうなときにお知らせします。手放すと決まったら、Narravが国内外のオークション会社をご紹介します。
+            </p>
+          </div>
         </div>
 
-        <div>
-          <span class="sec-tag">Trust &amp; Transparency</span>
-          <h2 class="trust-heading">透明な商流と、<br />権利への誠実な向き合い方。</h2>
-
-          <dl class="trust-list">
-            <div class="trust-row">
-              <dt>提携ギャラリーとの直接契約（預託・買戻しなし）</dt>
-              <dd>売買契約・お支払い・適格請求書（インボイス）発行・納品はすべて古物商許可を持つ提携ギャラリーと貴社間で直接完結します。Narravは代金を預からず、原画の預かり運用や買戻し保証も行いません。</dd>
-            </div>
-            <div class="trust-row">
-              <dt>作品リストはクローズドでのみご案内</dt>
-              <dd>著作権保護（著作権法第47条の2）および一点もの在庫の管理のため、具体的な作品の写真・作家名は公開ページに載せず、お問い合わせいただいた法人様へ個別にお届けしています。</dd>
-            </div>
-            <div class="trust-row">
-              <dt>所有権と著作権の分離・価格変動リスク</dt>
-              <dd>購入により移るのは現物の所有権のみで、著作権は原作者・権利者側に残ります（自社Webや広告・SNSへの転載はできません）。また市場価格は変動するため、将来の値上がりや売却成立はお約束できません。</dd>
-            </div>
-          </dl>
+        <div class="honest-bar">
+          値段は上がることも、下がることもあります。上がる見込みはお伝えしますが、約束はしません。
         </div>
       </div>
     </section>
 
-    <!-- Section 4: Dual CTA (HERALBONY CATALOG / CONTACT US pattern) + Minimal Form -->
-    <section id="action" class="cta-section">
+    <!-- Section 4: 取引の流れ（v8 P2・P6・P7） -->
+    <section id="flow" class="section">
       <div class="container">
-        <div class="dual-cta">
-          <div class="dual-col">
-            <div>
-              <div class="dual-en">CATALOG</div>
-              <p class="dual-jp">いまご案内できる作品リスト・価格目安をメールでお送りします。</p>
-            </div>
-            <button type="button" id="btnModeCatalog" class="btn-quiet active" onclick="switchMode('catalog')">
-              CATALOG REQUEST
-            </button>
-          </div>
+        <div class="sec-kicker">全体の流れ</div>
+        <h2 class="sec-title">代金はギャラリーへ直接。透明な取引です。</h2>
 
-          <div class="dual-col">
-            <div>
-              <div class="dual-en">CONTACT US</div>
-              <p class="dual-jp">空間・ご予算・導入時期や顧問税理士確認について個別にご相談いただけます。</p>
-            </div>
-            <button type="button" id="btnModeContact" class="btn-quiet" onclick="switchMode('contact')">
-              CONTACT FORM
-            </button>
+        <div class="flow-row">
+          <div class="flow-col">
+            <div class="flow-step">01 / NARRAV</div>
+            <h3>作品のご案内</h3>
+            <p>ご希望の作品やご予算を伺い、個別カタログで候補をご案内します。</p>
+          </div>
+          <div class="flow-col">
+            <div class="flow-step">02 / GALLERY</div>
+            <h3>直接契約・お渡し</h3>
+            <p>古物商許可を持つ提携ギャラリーが来歴説明・契約・代金受領・原画引渡しを行います。</p>
+          </div>
+          <div class="flow-col">
+            <div class="flow-step">03 / OWNER</div>
+            <h3>飾って楽しむ</h3>
+            <p>社長室や応接室に飾り、一点ものの原画と第1巻を日々お楽しみください。</p>
+          </div>
+          <div class="flow-col">
+            <div class="flow-step">04 / AUCTION</div>
+            <h3>売りどきに紹介</h3>
+            <p>AIで市場動向を追い続け、売却をご判断された際にオークション会社をご紹介します。</p>
           </div>
         </div>
 
-        <p class="no-push-note">初回のご案内・ご相談で購入をお願いすることはありません。</p>
+        <p class="direct-note">
+          代金は経営者様から提携ギャラリーへ直接お振り込みいただきます。Narravは代金を預からず、原画を買い取ることも、預かり保管・買戻し保証もしません。
+        </p>
+        <p class="rights-note">
+          ※ 購入により移転するのは現物の所有権のみです（キャラクター等の著作権は原作者・権利者側に残るため、自社広告やSNSへの転載はできません）。成約時、Narravは提携ギャラリーより紹介手数料を受領します。
+        </p>
+      </div>
+    </section>
 
-        <!-- Unified Clean Form -->
-        <div class="form-panel" id="formAnchor">
-          <div class="form-mode-head">
-            <h3 class="form-mode-title" id="formModeTitle">作品リストを取り寄せる</h3>
-            <span class="form-mode-sub" id="formModeSub">無料・法人限定</span>
+    <!-- Section 5: テスト案内フォーム（v8 P9） -->
+    <section id="request" class="section section-elev">
+      <div class="container form-split">
+        <div>
+          <div class="sec-kicker">テストご案内</div>
+          <h2 class="sec-title">まずは小さく、<br />個別にご案内しています。</h2>
+          <p class="sec-lead">
+            現在、少数の経営者様へ向けて「手描きの原画と第1巻」のテストご案内を行っています。ご希望の価格帯や好きな作品をお知らせいただければ、いまご案内できる作品リストをメールでお送りします。
+          </p>
+
+          <div class="poc-spec">
+            <div class="poc-spec-row">
+              <span>ご案内対象</span>
+              <span>原画（一点もの）＋ 第1巻</span>
+            </div>
+            <div class="poc-spec-row">
+              <span>ご案内方法</span>
+              <span>メールでの個別リスト送付（無料）</span>
+            </div>
+            <div class="poc-spec-row">
+              <span>初回営業</span>
+              <span>購入をお願いすることはありません</span>
+            </div>
           </div>
+        </div>
 
+        <div class="form-box">
           <form id="pocForm" novalidate>
             <div class="field">
               <label class="field-label" for="company">貴社名</label>
-              <input class="field-input" id="company" name="company" type="text" placeholder="株式会社〇〇" required />
+              <input class="input" id="company" name="company" type="text" placeholder="株式会社〇〇" required />
             </div>
 
             <div class="field">
               <label class="field-label" for="name">お名前</label>
-              <input class="field-input" id="name" name="name" type="text" placeholder="山田 太郎" required />
+              <input class="input" id="name" name="name" type="text" placeholder="山田 太郎" required />
             </div>
 
             <div class="field">
               <label class="field-label" for="email">メールアドレス</label>
-              <input class="field-input" id="email" name="email" type="email" placeholder="yamada@example.co.jp" required />
+              <input class="input" id="email" name="email" type="email" placeholder="yamada@example.co.jp" required />
             </div>
 
             <div class="field">
-              <span class="field-label">ご関心のある価格帯</span>
+              <span class="field-label">気になる価格帯（いくらなら検討したいか）</span>
               <div class="budget-grid">
-                <label class="budget-item">
+                <label class="budget-opt">
                   <input type="radio" name="budget" value="under40_single" checked />
-                  <span>〜39万円（まず1点）</span>
+                  <span>〜40万円（一括経費レンジ）</span>
                 </label>
-                <label class="budget-item">
+                <label class="budget-opt">
                   <input type="radio" name="budget" value="pack_multi" />
-                  <span>117〜273万円（複数点）</span>
+                  <span>100〜270万円（複数点まとめ）</span>
                 </label>
-                <label class="budget-item">
+                <label class="budget-opt">
                   <input type="radio" name="budget" value="high_100_195" />
-                  <span>100〜195万円（1点）</span>
+                  <span>40〜200万円（上位1点）</span>
                 </label>
-                <label class="budget-item">
+                <label class="budget-opt">
                   <input type="radio" name="budget" value="over200" />
-                  <span>リストを見て決めたい</span>
+                  <span>まず作品リストを見て決めたい</span>
                 </label>
               </div>
             </div>
 
             <div class="field">
-              <label class="field-label" for="interest" id="interestLabel">
-                お好きな作品・年代やご検討時期<span class="field-opt">任意</span>
+              <label class="field-label" for="interest">
+                好きな漫画作品・作家名<span class="field-opt">任意</span>
               </label>
-              <input class="field-input" id="interest" name="interest" type="text" placeholder="例：80〜90年代の少年漫画、今期決算前／来期期首で検討中など" />
+              <input class="input" id="interest" name="interest" type="text" placeholder="例：ドラゴンボール、ONE PIECE、スラムダンク、90年代ジャンプ作品など" />
             </div>
 
-            <label class="consent-label">
+            <label class="consent-row">
               <input type="checkbox" id="chkConsent" required />
-              <span>法人オフィスへの展示目的での問い合わせであり、<button type="button" class="inline-link" onclick="openModal()">重要事項（税務非保証・著作権・価格変動・提携ギャラリーへの情報共有）</button>を確認しました。</span>
+              <span>社内の展示目的での法人問い合わせであり、<button type="button" class="inline-link" onclick="openModal()">重要事項（税務非保証・著作権・価格変動・提携ギャラリーへの情報共有）</button>を確認しました。</span>
             </label>
 
             <div id="formErr" class="err-msg"></div>
 
-            <button type="submit" id="submitBtn" class="btn-send">作品リストを受け取る</button>
+            <button type="submit" id="submitBtn" class="btn-submit">作品リストを受け取る（無料）</button>
           </form>
 
-          <div id="doneState" class="done-state">
+          <div id="doneBox" class="done-box">
             <h3>受け付けました。</h3>
-            <p id="doneMsg">
-              お問い合わせありがとうございます。通常1営業日以内に、ご希望価格帯に合う作品リストと価格目安をメールでお送りします。
+            <p>
+              お問い合わせありがとうございます。通常1営業日以内に、いまご案内できる原画・第1巻の作品リストと価格目安をメールでお送りします。
             </p>
             <div id="debugBar" class="debug-bar" style="display:none;">
-              <span>ローカルテスト動作中：</span>
+              <span>テストモード（スプレッドシート連携前）：</span>
               <button type="button" class="inline-link" onclick="toggleDebug()">送信データを見る</button>
               ／
-              <button type="button" class="inline-link" onclick="resetForm()">フォームへ戻る</button>
+              <button type="button" class="inline-link" onclick="resetForm()">フォームに戻る</button>
               <pre id="debugJson" class="debug-json"></pre>
             </div>
           </div>
@@ -1221,8 +1207,8 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <div class="footer-brand">NARRAV</div>
-        <div>Narrav株式会社 — 提携ギャラリーへの顧客紹介および市場情報の提供を行います（売買契約・代金受領・納品は古物商許可保有の提携ギャラリーが直接実施します）。</div>
+        <div style="color:var(--ink); font-weight:500; letter-spacing:0.14em; margin-bottom:4px;">NARRAV</div>
+        <div>Narrav株式会社 — 見込顧客のご紹介および市場情報の提供を行います（売買契約・代金受領・商品引渡しは古物商許可を有する提携ギャラリーが直接行います）。</div>
       </div>
       <div>
         <button type="button" class="inline-link" onclick="openModal()" style="color:var(--ink-sub);">重要事項・免責</button>
@@ -1236,11 +1222,12 @@
       <button type="button" class="modal-close" aria-label="閉じる" onclick="closeModal()">&times;</button>
       <h3 id="modalTitle">重要事項・免責</h3>
       <ul>
-        <li><strong>Narravの立場と手数料</strong>：当社は古物商許可を有する提携ギャラリーへ見込顧客をご紹介する立場であり、売買契約の当事者ではありません。成約時、当社は提携ギャラリーより紹介手数料を受領します。</li>
-        <li><strong>税務処理の非保証</strong>：本ページの記載は一般的な税制の概要であり、税理士法に基づく個別の税務相談ではありません。減価償却の適用可否・償却資産税・売却時の益金課税は必ず貴社の顧問税理士にご確認ください。</li>
-        <li><strong>著作権の非移転</strong>：購入により移転するのは現物の所有権のみであり、著作権は作者・出版社・制作委員会等の権利者に帰属します。自社Webサイト・SNS・広告等への無断転載はできません。</li>
-        <li><strong>価格変動・保管・預託の否定</strong>：将来の値上がり・売却成立・買戻しはいずれも保証されません。預かり運用は行わず現物を貴社へ引き渡します。直射日光・湿度等による劣化管理は貴社責任となります。</li>
-        <li><strong>個人情報とカタログの秘密保持</strong>：作品案内のため入力情報は提携ギャラリーへ共有されます。個別にお送りする作品リストの第三者への転載はご遠慮ください。</li>
+        <li><strong>Narravの立場</strong>：当社は古物商許可を有する提携ギャラリーへ見込顧客をご紹介する立場であり、売買契約の当事者ではありません。成約時、提携ギャラリーより紹介手数料を受領します。</li>
+        <li><strong>税務の非保証</strong>：本ページの記載は一般的な税制の概要であり、税理士法に基づく個別の税務相談ではありません。漫画原稿・単行本での減価償却可否、償却資産税、売却時の益金課税は必ず顧問税理士にご確認ください。</li>
+        <li><strong>著作権の非移転</strong>：購入により移転するのは現物の所有権のみで、著作権は原作者・出版社・権利者側に残ります。自社Webサイト・SNS・広告等への無断転載はできません。</li>
+        <li><strong>価格変動・預託なし</strong>：将来の値上がり・売却成立・買戻しは保証されません。預かり運用は行わず現物を貴社へ引き渡します。直射日光・湿度による劣化管理は貴社責任となります。</li>
+        <li><strong>AI通知・オークション紹介</strong>：市場データの通知やオークション会社の紹介は参考情報の提供（努力義務）であり、予測精度や売却成立を保証するものではなく、予告の上で内容変更・終了する場合があります。</li>
+        <li><strong>個人情報と秘密保持</strong>：作品案内のため入力情報は提携ギャラリーへ共有されます。個別にお送りする作品リストの第三者への転載はご遠慮ください。</li>
       </ul>
     </div>
   </div>
@@ -1248,11 +1235,10 @@
   <script src="config.js"></script>
   <script>
     const POC_CONFIG = Object.assign(
-      { webhookUrl: '', variant: 'poc_v4_editorial' },
+      { webhookUrl: '', variant: 'poc_v5_v8core_dark' },
       window.POC_CONFIG || {}
     );
 
-    let currentMode = 'catalog';
     const params = new URLSearchParams(window.location.search);
     const utmData = {
       utm_source: params.get('utm_source') || '',
@@ -1262,26 +1248,6 @@
       referrer: document.referrer || ''
     };
 
-    function switchMode(mode) {
-      currentMode = mode;
-      document.getElementById('btnModeCatalog').classList.toggle('active', mode === 'catalog');
-      document.getElementById('btnModeContact').classList.toggle('active', mode === 'contact');
-
-      if (mode === 'catalog') {
-        document.getElementById('formModeTitle').textContent = '作品リストを取り寄せる';
-        document.getElementById('formModeSub').textContent = '無料・法人限定';
-        document.getElementById('interestLabel').innerHTML = 'お好きな作品・年代やご検討時期<span class="field-opt">任意</span>';
-        document.getElementById('interest').placeholder = '例：80〜90年代の少年漫画、今期決算前／来期期首で検討中など';
-        document.getElementById('submitBtn').textContent = '作品リストを受け取る';
-      } else {
-        document.getElementById('formModeTitle').textContent = '空間・ご予算を個別に相談する';
-        document.getElementById('formModeSub').textContent = 'オンライン15分〜・無料';
-        document.getElementById('interestLabel').innerHTML = 'ご相談内容・導入予定の空間<span class="field-opt">任意</span>';
-        document.getElementById('interest').placeholder = '例：応接室に複数点並べたい、顧問税理士確認用の資料が欲しいなど';
-        document.getElementById('submitBtn').textContent = '個別相談を申し込む';
-      }
-    }
-
     const modal = document.getElementById('termsModal');
     function openModal() { modal.classList.add('open'); }
     function closeModal() { modal.classList.remove('open'); }
@@ -1290,7 +1256,7 @@
     const form = document.getElementById('pocForm');
     const errEl = document.getElementById('formErr');
     const submitBtn = document.getElementById('submitBtn');
-    const doneState = document.getElementById('doneState');
+    const doneBox = document.getElementById('doneBox');
     const debugBar = document.getElementById('debugBar');
     const debugJson = document.getElementById('debugJson');
 
@@ -1323,12 +1289,12 @@
 
       const payload = {
         submitted_at: new Date().toISOString(),
-        lp_variant: `${POC_CONFIG.variant}_${currentMode}`,
+        lp_variant: POC_CONFIG.variant,
         utm: utmData,
         company,
         contact_name: name,
         email,
-        timing: currentMode === 'contact' ? 'individual_consultation' : 'catalog_request',
+        timing: 'catalog_request',
         selected_budget_tier: budget,
         interest_note: interest || '',
         simulator_snapshot: {},
@@ -1353,25 +1319,25 @@
           });
           form.style.display = 'none';
           debugBar.style.display = 'none';
-          doneState.classList.add('show');
+          doneBox.classList.add('show');
         } catch (err) {
           errEl.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
           errEl.classList.add('show');
         } finally {
           submitBtn.disabled = false;
-          switchMode(currentMode);
+          submitBtn.textContent = '作品リストを受け取る（無料）';
         }
       } else {
         debugJson.textContent = bodyStr;
         form.style.display = 'none';
         debugBar.style.display = 'block';
-        doneState.classList.add('show');
+        doneBox.classList.add('show');
       }
     });
 
     function toggleDebug() { debugJson.classList.toggle('show'); }
     function resetForm() {
-      doneState.classList.remove('show');
+      doneBox.classList.remove('show');
       debugJson.classList.remove('show');
       form.style.display = 'block';
     }
